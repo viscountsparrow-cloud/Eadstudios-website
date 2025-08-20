@@ -1,3 +1,5 @@
+import Head from "next/head";
+
 export default function Projects() {
   const projects = [
     { title: "The Incubay", desc: "A startup reality format blending media and investment." },
@@ -7,6 +9,7 @@ export default function Projects() {
 
   return (
     <main className="bg-black text-white min-h-screen p-12">
+      <Head><title>Projects — EAD Studios</title></Head>
       <h1 className="text-4xl font-bold mb-6">Our Projects</h1>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {projects.map((p) => (
